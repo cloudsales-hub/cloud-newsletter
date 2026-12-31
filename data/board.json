@@ -1,47 +1,181 @@
 {
  "meta": {
   "basis": "공개판",
-  "latestNo": 65,
+  "latestNo": 66,
   "sources": [
    {
     "k": "g2b",
     "name": "나라장터 입찰공고·사전규격",
     "st": "정상",
-    "at": "2026-12-30T07:58:00+09:00",
-    "note": "셸 API 전체 목록(입찰 914건·사전규격 271건, 12/29 08:30~12/30 08:00) — 신규 1건(차세대 지방행정공통시스템 본공고, RFP 가능), 대구 인프라 사전규격 시한 경과"
+    "at": "2026-12-31T08:00:00+09:00",
+    "note": "셸 API 전체 목록(입찰 820건·사전규격 292건, 12/30 08:30~12/31 08:00) — 신규 2건(수협쇼핑 DR·KLID 클라우드 보안관제, 둘 다 RFP 가능·C), 참여 제한 본공고 2건 제외"
    },
    {
     "k": "award",
     "name": "나라장터 개찰·낙찰",
     "st": "정상",
-    "at": "2026-12-30T08:02:00+09:00",
-    "note": "개찰결과 목록 — KLID 공통기반·DR 수의 아이티센엔텍·농림검역 수의 에이치엘시스템·남구 수의 한결정보기술(모두 1개사), 낙찰정보 4개 키워드 1건"
+    "at": "2026-12-31T08:02:00+09:00",
+    "note": "개찰결과 목록 — 정부24 2차 수의 솔리데오 38.96억 원(1개사), 낙찰정보 6개 키워드 신규 0건"
    },
    {
     "k": "nipa",
     "name": "NIPA 입찰·사업공고",
     "st": "정상",
-    "at": "2026-12-30T08:06:00+09:00",
-    "note": "사업공고 최신 12/30(#349 가상융합), 입찰공고 최신 12/25 — 클라우드 신규 없음"
+    "at": "2026-12-31T08:05:00+09:00",
+    "note": "입찰공고 최신 12/31(평가운영 지원 재공고) — 클라우드 신규 없음, 사업공고는 저장본(10월)만 조회돼 확인 예정"
    },
    {
     "k": "nia",
     "name": "NIA 입찰공고",
     "st": "정상",
-    "at": "2026-12-30T08:06:00+09:00",
-    "note": "12/29 저장본, 최신 12/24 — 클라우드 신규 없음"
+    "at": "2026-12-31T08:05:00+09:00",
+    "note": "12/30 저장본, 최신 12/29 — 클라우드 신규 없음"
    },
    {
     "k": "ncloud",
     "name": "네이버클라우드 공지(민간·공공·금융)",
     "st": "정상",
-    "at": "2026-12-30T08:06:00+09:00",
-    "note": "신규 0건 — 민간 최신 12/28(작업), 공공·금융 최신 12/25"
+    "at": "2026-12-31T08:05:00+09:00",
+    "note": "신규 0건 — 민간 최신 12/28(작업), 공공·금융 최신 12/25, Managed Backup 오늘 삭제"
    }
   ],
-  "updatedAt": "2026-12-30T08:40:00+09:00"
+  "updatedAt": "2026-12-31T08:45:00+09:00"
  },
  "issues": [
+  {
+   "no": 66,
+   "date": "2026-12-31",
+   "day": "목",
+   "articles": 8,
+   "bids": 0,
+   "oneline": "공공 NKS 침해 피해 기관 협의와 공공 Classic의 CSAP 제외 서버 운영 지적이 이어져 공공 고객의 키 교체·서버 인증 상태 점검 수요가 커졌고, 차세대 지방행정공통시스템 설명회(1/7)가 다가왔다.",
+   "news_items": [
+    {
+     "title": "[긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어",
+     "source": "뉴스클레임",
+     "date": "2026-12-31",
+     "area": "금융",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089312"
+    },
+    {
+     "title": "[이슈플러스] NHN·네이버 이어 카카오까지…클라우드 3사 다 털렸다",
+     "source": "딜사이트경제TV",
+     "date": "2026-12-30",
+     "area": "공공",
+     "url": "https://news.nate.com/view/20261230n26185"
+    },
+    {
+     "title": "클라우드 4사 잇단 해킹…고객사 통제 밖 '인프라 보안' 비상",
+     "source": "녹색경제신문",
+     "date": "2026-12-30",
+     "area": "민간",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=359064"
+    },
+    {
+     "title": "1527억 들여 지방행정공통시스템 전면 개편…AI·클라우드 네이티브 도입",
+     "source": "네이트 뉴스",
+     "date": "2026-12-30",
+     "area": "공공",
+     "url": "https://m.news.nate.com/view/20261230n17449"
+    },
+    {
+     "title": "구미 5조 투자유치에 고용 3723명…AI 데이터센터가 견인",
+     "source": "데일리안",
+     "date": "2026-12-30",
+     "area": "민간",
+     "url": "https://www.dailian.co.kr/news/view/1733838/"
+    },
+    {
+     "title": "AI가 계좌이체·보험 가입까지…금융시장 대전환 예고",
+     "source": "엠에스투데이",
+     "date": "2026-12-30",
+     "area": "금융",
+     "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200926"
+    },
+    {
+     "title": "NHN·네이버 이어 국내 CSP까지 해킹…피해 규모는 미공개",
+     "source": "알파경제",
+     "date": "2026-12-30",
+     "area": "민간",
+     "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=206027"
+    },
+    {
+     "title": "국내 CSP, 보안인증 제외되도 운영…공공 클라우드 사후관리 허점",
+     "source": "뉴스핌",
+     "date": "2026-12-29",
+     "area": "공공",
+     "url": "https://www.newspim.com/news/view/20261228001075"
+    }
+   ],
+   "bid_items": [],
+   "delta": {
+    "base": 65,
+    "at": "2026-12-31T08:45:00+09:00",
+    "items": [
+     {
+      "b": "new",
+      "bt": "신규",
+      "g": "C",
+      "n": "수협쇼핑 DR 구축",
+      "no": "R26BK01930627",
+      "r": "",
+      "tags": [
+       "HW 도입 DR",
+       "가격 80:20"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930627&bidPbancOrd=000"
+     },
+     {
+      "b": "new",
+      "bt": "신규",
+      "g": "C",
+      "n": "KLID 클라우드 보안관제",
+      "no": "R26BD00320989",
+      "r": "",
+      "tags": [
+       "보안관제 전문",
+       "의견 마감 1/6"
+      ],
+      "url": "https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00320989"
+     },
+     {
+      "b": "chk",
+      "bt": "확인",
+      "g": "C",
+      "n": "KLID 차세대 지방행정공통",
+      "no": "R26BK01915511",
+      "r": "",
+      "tags": [
+       "행안부 공고 발표",
+       "16개 시·도 통합"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915511&bidPbancOrd=000"
+     },
+     {
+      "b": "out",
+      "bt": "제외",
+      "n": "농정원 전산자원 유지관리",
+      "no": "R26BK01929634",
+      "r": "",
+      "tags": [
+       "확인서·직접생산"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929634&bidPbancOrd=000"
+     },
+     {
+      "b": "out",
+      "bt": "제외",
+      "n": "서울과기대 슈퍼컴 유지관리",
+      "no": "R26BK01920965",
+      "r": "",
+      "tags": [
+       "확인서·직접생산"
+      ],
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920965&bidPbancOrd=000"
+     }
+    ]
+   }
+  },
   {
    "no": 65,
    "date": "2026-12-30",
@@ -1702,211 +1836,9 @@
    "articles": 15,
    "bids": 0,
    "oneline": "국정자원 대구 PPP 3전산실을 민간 CSP에 추가로 개방하는 절차가 시작돼 공공 PPP의 사업자 구도가 넓어질 전망이다. 입찰은 어제 마감한 추적 5건 중 4건이 단독 응찰로 다시 유찰됐고, 공공 GPU 임차는 추가 공고·수의계약 여부가 관심사다.",
-   "news_items": [
-    {
-     "title": "관리망까지 뚫렸나…국내 클라우드 사업자, 해킹 후 4개 리전 인증서 교체",
-     "source": "뉴스1",
-     "date": "2026-12-15",
-     "area": "민간",
-     "url": "https://www.news1.kr/it-science/security-hacking/6384212"
-    },
-    {
-     "title": "국내 클라우드 사업자, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정",
-     "source": "데일리시큐",
-     "date": "2026-12-15",
-     "area": "민간",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210256"
-    },
-    {
-     "title": "삼성SDS·LG CNS·SK AX·메가존, 앤스로픽 AI '클로드' 판매 나서",
-     "source": "주간한국",
-     "date": "2026-12-15",
-     "area": "민간",
-     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199004"
-    },
-    {
-     "title": "효율적인 GPU 확보·운영 방안 ‘하이브리드 GPUaaS’",
-     "source": "데이터넷",
-     "date": "2026-12-15",
-     "area": "민간",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301251"
-    },
-    {
-     "title": "이노그리드·베스핀글로벌, 공공 AI 에이전트 시장 공략",
-     "source": "이데일리",
-     "date": "2026-12-15",
-     "area": "민간",
-     "url": "http://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02099206645678848"
-    },
-    {
-     "title": "[국내 CSP 리스크] 김유원, 독자 AI 탈락·엔클루 종료… 기술·보안 관리 부담",
-     "source": "뉴스클레임",
-     "date": "2026-12-15",
-     "area": "민간",
-     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086993"
-    },
-    {
-     "title": "한국외대·국내 CSP, AI 바이브코딩 대회 성료…355개팀 참여",
-     "source": "아시아경제",
-     "date": "2026-12-15",
-     "area": "민간",
-     "url": "https://view.asiae.co.kr/article/2026121015264228960"
-    },
-    {
-     "title": "대구PPP 3전산실 민간에 추가 개방…네이버 등 5개사 이상 경쟁 구도",
-     "source": "전자신문",
-     "date": "2026-12-15",
-     "area": "공공",
-     "url": "https://www.etnews.com/20261215000231"
-    },
-    {
-     "title": "국내 CSP 보안 AI, GPU 이어 데이터도 받는다 [현장+]",
-     "source": "블로터",
-     "date": "2026-12-15",
-     "area": "공공",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=681371"
-    },
-    {
-     "title": "정부, 국산 보안 AI 키운다…데이터 확보부터 상용화까지 1200억",
-     "source": "매일경제",
-     "date": "2026-12-15",
-     "area": "공공",
-     "url": "https://www.mk.co.kr/news/it/12234886"
-    },
-    {
-     "title": "NIA, 공공 SaaS 우수기업 선정…로민·솔빛시스템 수상",
-     "source": "ZDNet",
-     "date": "2026-12-15",
-     "area": "공공",
-     "url": "https://zdnet.co.kr/view/?no=20261215160928"
-    },
-    {
-     "title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진",
-     "source": "연합뉴스",
-     "date": "2026-12-15",
-     "area": "금융",
-     "url": "https://www.yna.co.kr/view/AKR20261214120800002?section=economy/all"
-    },
-    {
-     "title": "금융보안원, 내년 1월 조직개편…신입 채용 늘리고 90%는 IT·정보보호 인력으로",
-     "source": "헤럴드경제",
-     "date": "2026-12-15",
-     "area": "금융",
-     "url": "https://mbiz.heraldcorp.com/article/10970283"
-    },
-    {
-     "title": "가이드라인 없는 '망분리 완화' 대혼란..CISO '사법포비아'",
-     "source": "파이낸셜뉴스",
-     "date": "2026-12-15",
-     "area": "금융",
-     "url": "https://www.fnnews.com/news/202612151513199936"
-    },
-    {
-     "title": "\"보안사고 나면 나도 책임\"… CISO, 데이터 개방에 소극적",
-     "source": "파이낸셜뉴스",
-     "date": "2026-12-15",
-     "area": "금융",
-     "url": "https://www.fnnews.com/news/202612151839557517"
-    }
-   ],
+   "news_items": [],
    "bid_items": [],
-   "delta": {
-    "base": 54,
-    "at": "2026-12-16T08:20:00+09:00",
-    "items": [
-     {
-      "b": "dn",
-      "bt": "하향",
-      "n": "외교부 재외공관 클라우드 재공고",
-      "no": "R26BK01887631",
-      "from": "B",
-      "to": "C",
-      "tags": [
-       "준비 기간 6일",
-       "마감 12/22"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01887631&bidPbancOrd=000",
-      "r": ""
-     },
-     {
-      "b": "dn",
-      "bt": "하향",
-      "n": "KLID 공통기반·DR 재공고",
-      "no": "R26BK01891905",
-      "g": "C",
-      "tags": [
-       "준비 기간 6일",
-       "마감 12/22"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01891905&bidPbancOrd=000",
-      "r": ""
-     },
-     {
-      "b": "dn",
-      "bt": "하향",
-      "n": "국방 AI데이터센터 ISP",
-      "no": "R26BK01839903",
-      "g": "C",
-      "tags": [
-       "준비 기간 20일"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839903&bidPbancOrd=000",
-      "r": ""
-     },
-     {
-      "b": "chk",
-      "bt": "확인",
-      "n": "외교부·KLID·기상청·서민금융 재공고",
-      "k": 4,
-      "nos": [
-       "R26BK01887631",
-       "R26BK01891905",
-       "R26BK01890788",
-       "R26BK01899200"
-      ],
-      "no": "R26BK01887631",
-      "g": "C",
-      "tags": [
-       "원공고 단독 응찰"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01887631&bidPbancOrd=000",
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "종료",
-      "n": "국회도서관 클라우드 임차",
-      "no": "R26BK01847141",
-      "tags": [
-       "마감 12/16"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847141&bidPbancOrd=000",
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "제외",
-      "n": "울주군 방사능방재 클라우드",
-      "no": "R26BK01906669",
-      "tags": [
-       "확인서·직접생산"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01906669&bidPbancOrd=000",
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "제외",
-      "n": "기상과학원 GPU 서버 유지관리",
-      "no": "R26BK01905815",
-      "tags": [
-       "중소기업 확인서"
-      ],
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01905815&bidPbancOrd=000",
-      "r": ""
-     }
-    ]
-   }
+   "delta": null
   },
   {
    "no": 54,
@@ -1915,161 +1847,9 @@
    "articles": 8,
    "bids": 0,
    "oneline": "국내 클라우드 사업자 침해가 결제·자동차·해외 게임사의 서비스 이전까지 번지면서 고객사의 CSP 분산·DR 이중화 수요가 구체화됐다. 진흥주간에서는 공공기관 5곳이 클라우드 전환 유공으로 표창을 받았다. 입찰은 오늘 마감 5건이 빠져 진행 중 15건이고, 소규모 공공 클라우드 임차(12/16)와 12/22 재공고 2건이 이번 주 핵심이다",
-   "news_items": [
-    {
-     "title": "클라우드 한 곳 뚫리자 결제·자동차·게임까지…현실화한 '해킹 도미노'",
-     "source": "더퍼블릭",
-     "date": "2026-12-14",
-     "area": "민간",
-     "url": "https://www.thepublic.kr/news/articleView.html?idxno=331393"
-    },
-    {
-     "title": "NHN페이코 해킹 불똥 튄 카페24·메이크샵…이커머스 '연결의 역설'",
-     "source": "데일리한국",
-     "date": "2026-12-14",
-     "area": "민간",
-     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1435285"
-    },
-    {
-     "title": "MS 클라우드 스토리지 장애 11시간 만에 복구…원인 조사 지속",
-     "source": "ZDNet",
-     "date": "2026-12-14",
-     "area": "민간",
-     "url": "https://zdnet.co.kr/view/?no=20261214142225"
-    },
-    {
-     "title": "류제명 차관 \"데이터·클라우드 역량 결집해 AI 3대 강국 도약\"",
-     "source": "ZDNet",
-     "date": "2026-12-14",
-     "area": "공공",
-     "url": "https://zdnet.co.kr/view/?no=20261214170346"
-    },
-    {
-     "title": "한국교통안전공단, '클라우드 산업발전 유공 과학기술정보통신부 부총리상' 수상",
-     "source": "뉴스미터",
-     "date": "2026-12-14",
-     "area": "공공",
-     "url": "https://newsmeter.co.kr/article/1004102"
-    },
-    {
-     "title": "무료 국민 AI에 밀릴라…국내 유료 AI 기업들 생존 셈법 알아보니",
-     "source": "EBN",
-     "date": "2026-12-14",
-     "area": "공공",
-     "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734521"
-    },
-    {
-     "title": "금융권 AX 추진방안 관련 금융회사의 대응과 과제",
-     "source": "법률신문",
-     "date": "2026-12-14",
-     "area": "금융",
-     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231072"
-    },
-    {
-     "title": "JB금융, 전북·광주은행 AICC 구축 '박차'…그룹 공동 클라우드 활용해 자원 효율화 기대",
-     "source": "디지털데일리",
-     "date": "2026-12-12",
-     "area": "금융",
-     "url": "https://ddaily.co.kr/page/view/2026121220021805260"
-    }
-   ],
+   "news_items": [],
    "bid_items": [],
-   "delta": {
-    "base": 53,
-    "at": "2026-12-15T08:20:00+09:00",
-    "items": [
-     {
-      "b": "chk",
-      "bt": "확인",
-      "n": "EBS 웹서비스 클라우드 운영",
-      "no": "R26BD00312834",
-      "url": "https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00312834",
-      "g": "B",
-      "tags": [
-       "본공고 대기",
-       "의견 마감"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "제외",
-      "n": "과학기술인력개발원 클라우드 운영",
-      "no": "R26BK01903421",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903421&bidPbancOrd=000",
-      "tags": [
-       "확인서·직접생산"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "종료",
-      "n": "경찰청 슈퍼컴 GPU 임차",
-      "no": "R26BK01868245",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868245&bidPbancOrd=000",
-      "tags": [
-       "마감 12/15"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "종료",
-      "n": "직업능력 AI 심사 IaaS 임차",
-      "no": "R26BK01875950",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875950&bidPbancOrd=000",
-      "tags": [
-       "마감 12/15"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "종료",
-      "n": "수산과학원 슈퍼컴 노드 임차",
-      "no": "R26BK01868350",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868350&bidPbancOrd=000",
-      "tags": [
-       "마감 12/15"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "종료",
-      "n": "KLID 지역클라우드센터 유지관리",
-      "no": "R26BK01880210",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880210&bidPbancOrd=000",
-      "tags": [
-       "마감 12/15"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "종료",
-      "n": "정부24 네이티브 전환 2차",
-      "no": "R26BK01876478",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876478&bidPbancOrd=000",
-      "tags": [
-       "마감 12/15"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "종료",
-      "n": "국가상수도 네이티브 ISP",
-      "no": "R26BD00297404",
-      "url": "https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00297404",
-      "tags": [
-       "본공고 없음"
-      ],
-      "r": ""
-     }
-    ]
-   }
+   "delta": null
   },
   {
    "no": 53,
@@ -2078,121 +1858,9 @@
    "articles": 8,
    "bids": 0,
    "oneline": "주말 사이 대기업 계열과 대학까지 '클라우드 관리 협력사·사업자를 거친' 침해가 이어져 공급망(제3자) 클라우드 보안이 영업의 첫 화두가 됐다. 새 공식 공고 3건은 모두 클라우드 운영 과업이 작은 관찰 대상이고 소액 클라우드 MSP 사전규격 1건은 확인서·직접생산 요구로 중소기업 기준 참여가 제한된다. 이번 주는 공공 GPU 임차(12/15)·클라우드 임차(12/16) 마감 대응이 핵심이다",
-   "news_items": [
-    {
-     "title": "삼성전자, 클라우드 협력사發 해킹 조사 착수… 8일간 국내 8개 기업 피해",
-     "source": "CEO경제신문",
-     "date": "2026-12-14",
-     "area": "민간",
-     "url": "https://ceoeconomy.com/kr/article/samsung-probes-cloud-partner-breach-as-eighth-korean-firm-hit-in-eight-day"
-    },
-    {
-     "title": "솔트웨어, 매출의 83%가 클라우드 수수료로 지출되며 3분기 누적 적자 17억5000만원 기록",
-     "source": "리지 경제학",
-     "date": "2026-12-13",
-     "area": "민간",
-     "url": "https://www.rezyeconomics.com/numbers/2026/12/13/saltware-cloud-margin-squeeze/"
-    },
-    {
-     "title": "클라우드 뚫리자 페이코 정보 유출…사업 다각화에 보안 리스크 부각",
-     "source": "뉴스핌",
-     "date": "2026-12-13",
-     "area": "민간",
-     "url": "https://web3.newspim.com/news/view/20261211000576"
-    },
-    {
-     "title": "[해외 보안뉴스] 2026년 12월 13일 주요 보안 이슈 요약(나이스정보통신 머니플러스 해킹)",
-     "source": "DailySec",
-     "date": "2026-12-12",
-     "area": "금융",
-     "url": "https://sideba.com/blog/security-news-daily-2026-12-13"
-    },
-    {
-     "title": "\"같은 클라우드 침해인데\"…정부, 대기업 계열 해킹 '합조단' 서두른 까닭",
-     "source": "뉴시스",
-     "date": "2026-12-11",
-     "area": "민간",
-     "url": "https://www.newsis.com/view/NISX20261211_0003905712"
-    },
-    {
-     "title": "숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출…추가 피해 조사 중",
-     "source": "데일리시큐",
-     "date": "2026-12-11",
-     "area": "공공",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210161"
-    },
-    {
-     "title": "휴네시온, 한국부동산원 N2SF 구축…공공·금융시장 공략",
-     "source": "전자신문",
-     "date": "2026-12-11",
-     "area": "공공",
-     "url": "https://www.etnews.com/20261211000149"
-    },
-    {
-     "title": "[공공돋보기] 디지털 강국의 얇은 방패",
-     "source": "공공뉴스",
-     "date": "2026-12-11",
-     "area": "공공",
-     "url": "http://www.00news.co.kr/news/articleView.html?idxno=108791"
-    }
-   ],
+   "news_items": [],
    "bid_items": [],
-   "delta": {
-    "base": 52,
-    "at": "2026-12-14T08:20:00+09:00",
-    "items": [
-     {
-      "b": "new",
-      "bt": "신규",
-      "n": "충북 제조AX GPU 서버 구축",
-      "no": "R26BK01899958",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899958&bidPbancOrd=000",
-      "g": "C",
-      "tags": [
-       "HW 구축",
-       "마감 12/23"
-      ],
-      "r": ""
-     },
-     {
-      "b": "new",
-      "bt": "신규",
-      "n": "서민금융 DR 고도화 재공고",
-      "no": "R26BK01899200",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899200&bidPbancOrd=000",
-      "g": "C",
-      "tags": [
-       "상주",
-       "마감 12/22"
-      ],
-      "r": ""
-     },
-     {
-      "b": "chk",
-      "bt": "확인",
-      "n": "소방청 네이티브 전환 감리",
-      "no": "R26BK01893916",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01893916&bidPbancOrd=000",
-      "g": "C",
-      "tags": [
-       "본공고 전환",
-       "감리"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "제외",
-      "n": "부동산원 건축서비스 클라우드 MSP",
-      "no": "R26BD00315423",
-      "url": "https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00315423",
-      "tags": [
-       "확인서·직접생산"
-      ],
-      "r": ""
-     }
-    ]
-   }
+   "delta": null
   },
   {
    "no": 52,
@@ -2201,111 +1869,9 @@
    "articles": 9,
    "bids": 0,
    "oneline": "금융당국이 보안 목적 외부 AI·SaaS의 망분리 예외를 비조치의견서 없이 상시 허용하기로 했고(2027년 1분기 규정 개정), 정부는 사이버보안 AI 연계 4개 사업 1,200억 원(AI·클라우드 기반 서비스형 보안 보급 500억 원)을 공개했다. 새 공식 공고는 없었고 소액 클라우드 유지보수 1건은 확인서·직접생산 요구로 중소기업 기준 참여가 제한된다. 다음 주 월~수(12/14~12/16) 공공 GPU·클라우드 임차 마감이 몰린다",
-   "news_items": [
-    {
-     "title": "전자금융·온투업 해킹 47건에 60억 탈취…보안 강화",
-     "source": "연합뉴스",
-     "date": "2026-12-10",
-     "area": "금융",
-     "url": "https://www.yna.co.kr/view/AKR20261210120000002"
-    },
-    {
-     "title": "한전·클라우드 사업자 해킹, 금융정보 유출…非금융사도 금융당국 보고해야",
-     "source": "뉴스1",
-     "date": "2026-12-10",
-     "area": "금융",
-     "url": "https://www.news1.kr/finance/general-finance/6382189"
-    },
-    {
-     "title": "금융위 \"하루 해킹 시도 10만~15만건\"...중소 금융사에 무상 보안관제 확대",
-     "source": "뉴스핌",
-     "date": "2026-12-10",
-     "area": "금융",
-     "url": "https://search.newspim.com/news/view/20261210001184"
-    },
-    {
-     "title": "'1200억 규모' 특파모 연계 사업 추진…KISA, 15일 사업 설명회 개최",
-     "source": "뉴시스",
-     "date": "2026-12-10",
-     "area": "공공",
-     "url": "https://www.newsis.com/view/NISX20261210_0003903115"
-    },
-    {
-     "title": "국내 CSP, 군 실전 경험 AI에 담는다…사이버작전사령부와 맞손",
-     "source": "ZDNet",
-     "date": "2026-12-10",
-     "area": "공공",
-     "url": "https://zdnet.co.kr/view/?no=20261210104157"
-    },
-    {
-     "title": "[현장] 국내 CSP, AI 데이터센터 전력 특례 상한 100MW 제안",
-     "source": "아이티데일리",
-     "date": "2026-12-10",
-     "area": "공공",
-     "url": "https://bizcru.sh/ko/news/article/20261210-9413"
-    },
-    {
-     "title": "정부, LG 3사 사이버 침해에 민관합동조사단 구성…합동조사 착수",
-     "source": "뉴스핌",
-     "date": "2026-12-10",
-     "area": "민간",
-     "url": "https://search.newspim.com/news/view/20261210001409"
-    },
-    {
-     "title": "이 대통령 \"10대 국가전략기술 시설 보안실태점검 신속 실시\" 주문",
-     "source": "뉴시스",
-     "date": "2026-12-10",
-     "area": "민간",
-     "url": "https://www.newsis.com/view/NISX20261210_0003903255"
-    },
-    {
-     "title": "하시코프, 테라폼 클라우드 침해 확인... HCP Terraform 서비스 중단",
-     "source": "제로위즈",
-     "date": "2026-12-10",
-     "area": "민간",
-     "url": "https://zerowiz.com/magazine/news/2026-12-10-hashicorp-hcp-terraform-breach"
-    }
-   ],
+   "news_items": [],
    "bid_items": [],
-   "delta": {
-    "base": 51,
-    "at": "2026-12-11T08:30:00+09:00",
-    "items": [
-     {
-      "b": "out",
-      "bt": "제외",
-      "n": "KISDI 클라우드·서버 유지보수",
-      "no": "R26BK01895662",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01895662&bidPbancOrd=000",
-      "tags": [
-       "확인서·직접생산"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "종료",
-      "n": "지식재산처 전산자원 재공고",
-      "no": "R26BK01858883",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858883&bidPbancOrd=000",
-      "tags": [
-       "마감 12/11"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "종료",
-      "n": "서민금융 DR 고도화",
-      "no": "R26BK01864374",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864374&bidPbancOrd=000",
-      "tags": [
-       "마감 12/11"
-      ],
-      "r": ""
-     }
-    ]
-   }
+   "delta": null
   },
   {
    "no": 51,
@@ -2314,150 +1880,9 @@
    "articles": 6,
    "bids": 1,
    "oneline": "국내 CSP 리전 침해 여파 속에 카드사·예탁원 유출이 이어지고 AIDC 특별법 하위법령 공청회가 열렸다. 12/9 마감 공공 유지관리 2건(KLID 공통기반·DR 269.45억 원, 기상청 슈퍼컴 5호기)은 유찰 후 12/22 마감으로 재공고됐고, 새 클라우드 유지관리 2건은 확인서·직접생산 요구로 중소기업 기준 참여가 제한된다. 다음 주 화요일(12/15) 공공 GPU·클라우드 임차 재공고 마감이 몰린다",
-   "news_items": [
-    {
-     "title": "'AI 데이터센터' 특례, 알박기·쪼개기 논란에…정부 \"편법 신청 차단\"",
-     "source": "뉴시스",
-     "date": "2026-12-09",
-     "area": "공공",
-     "url": "https://www.newsis.com/view/NISX20261209_0003902493"
-    },
-    {
-     "title": "\"점검 끝냈는데 또 터졌다\"…금융권 해킹 안전지대 '無'",
-     "source": "뉴스1",
-     "date": "2026-12-09",
-     "area": "금융",
-     "url": "https://www.news1.kr/finance/insurance-card/6381679"
-    },
-    {
-     "title": "현대카드 80만명 정보 유출…'핵심 전산망' 밖 보안 사각지대 노출",
-     "source": "뉴스핌",
-     "date": "2026-12-09",
-     "area": "금융",
-     "url": "https://search.newspim.com/news/view/20261209001071"
-    },
-    {
-     "title": "국내 CSP \"보안 독파모, 국방 AX 사업에도 활용\"",
-     "source": "뉴스1",
-     "date": "2026-12-09",
-     "area": "공공",
-     "url": "https://www.news1.kr/it-science/internet-platform/6381264"
-    },
-    {
-     "title": "국내 CSP, 소버린 국방AI 개발한다…폐쇄망 보안 강조",
-     "source": "연합뉴스",
-     "date": "2026-12-09",
-     "area": "공공",
-     "url": "https://www.yna.co.kr/view/AKR20261209110700017"
-    },
-    {
-     "title": "[특징주] 간편결제 개인정보 유출 여파에 보안株 강세…한국전자인증 상한가",
-     "source": "뉴스핌",
-     "date": "2026-12-09",
-     "area": "민간",
-     "url": "http://www.newspim.com/news/view/20261209000299"
-    }
-   ],
-   "bid_items": [
-    {
-     "name": "2027년 자치단체 공통기반 및 재해복구시스템 유지관리(재공고)",
-     "agency": "한국지역정보개발원",
-     "kind": "재공고",
-     "scale": "배정 269.45억 원",
-     "no": "R26BK01891905",
-     "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01891905&bidPbancOrd=000",
-     "src": "나라장터"
-    }
-   ],
-   "delta": {
-    "base": 50,
-    "at": "2026-12-10T08:20:00+09:00",
-    "items": [
-     {
-      "b": "dn",
-      "bt": "하향",
-      "n": "국회도서관 클라우드 임차",
-      "no": "R26BK01847141",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847141&bidPbancOrd=000",
-      "tags": [
-       "준비 기간 6일",
-       "마감 12/16"
-      ],
-      "g": "선별 참여",
-      "r": ""
-     },
-     {
-      "b": "new",
-      "bt": "신규",
-      "g": "관망",
-      "n": "KLID 공통기반·DR 재공고",
-      "no": "R26BK01891905",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01891905&bidPbancOrd=000",
-      "tags": [
-       "원공고 유찰 추정",
-       "마감 12/22"
-      ],
-      "r": ""
-     },
-     {
-      "b": "new",
-      "bt": "신규",
-      "g": "관망",
-      "n": "기상청 슈퍼컴 5호기 재공고",
-      "no": "R26BK01890788",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01890788&bidPbancOrd=000",
-      "tags": [
-       "HW 운영",
-       "마감 12/22"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "제외",
-      "n": "경기교육청 교육용 클라우드 재공고",
-      "no": "R26BK01890884",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01890884&bidPbancOrd=000",
-      "tags": [
-       "확인서·직접생산"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "제외",
-      "n": "부산경제진흥원 가상화 유지보수",
-      "no": "R26BK01893096",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01893096&bidPbancOrd=000",
-      "tags": [
-       "중소기업 확인서"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "제외",
-      "n": "국립생물자원관 전산자원 재등록",
-      "no": "R26BK01890868",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01890868&bidPbancOrd=000",
-      "tags": [
-       "사전규격 불가 승계"
-      ],
-      "r": ""
-     },
-     {
-      "b": "out",
-      "bt": "종료",
-      "n": "사회보장정보원 전산자원 재공고",
-      "no": "R26BK01832142",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01832142&bidPbancOrd=000",
-      "tags": [
-       "마감 12/10"
-      ],
-      "r": ""
-     }
-    ]
-   }
+   "news_items": [],
+   "bid_items": [],
+   "delta": null
   },
   {
    "no": 50,
@@ -2468,11 +1893,7 @@
    "oneline": "국내 CSP 리전 침해가 다른 리전으로 번져 고객사인 간편결제 회원 약 606만 명 정보 유출로 이어졌고 금융당국이 현장점검에 들어갔다. 새 공고 4건 중 2건은 확인서·직접생산 요구로 빠지고 외교부 재외공관 클라우드 재공고(21.23억 원)가 남았다. 다음 주 화요일(12/15) 공공 GPU·클라우드 임차 재공고 마감이 몰린다",
    "news_items": [],
    "bid_items": [],
-   "delta": {
-    "base": 49,
-    "at": "2026-12-09T08:20:00+09:00",
-    "items": []
-   }
+   "delta": null
   },
   {
    "no": 49,
@@ -2937,22 +2358,6 @@
  ],
  "schedule": [
   {
-   "area": "공공",
-   "check": "쪼개기 판단 단위·보증금 제도 반영 여부",
-   "date": "2026-12-30",
-   "id": "sc116",
-   "item": "AIDC 특별법 시행령·시행규칙 제정안 의견 수렴 마감",
-   "label": "12/30(수)"
-  },
-  {
-   "id": "sc162",
-   "area": "입찰",
-   "date": "2026-12-30",
-   "label": "12/30(수)",
-   "item": "정부24 클라우드 네이티브 전환 2차 수의시담(R26BK01927793, 39.79억 원) 11:00 — 원공고 R26BK01876478 단일응찰 유찰 뒤",
-   "check": "수의 상대·하도급"
-  },
-  {
    "area": "금융",
    "check": "핀테크 고객 대응",
    "date": "2026-12-31",
@@ -2973,7 +2378,7 @@
    "check": "본공고 참가자격·평가 비율",
    "date": "2026-12-31",
    "id": "sc157",
-   "item": "총신대 LMS 임대 사업자 선정 사전규격(R26BD00320066, 1.5억 원) 의견 마감 23:59",
+   "item": "12/31(목) 총신대 LMS 임대 사업자 선정 사전규격(R26BD00320066, 1.5억 원) 의견 마감 23:59 — 본공고 참가자격 확인",
    "label": "12/31(목)"
   },
   {
@@ -2997,7 +2402,7 @@
    "check": "백업 파일 보관·Backup 전환",
    "date": "2026-12-31",
    "id": "sc86",
-   "item": "네이버클라우드 Managed Backup 백업 파일 보관 종료·삭제(민간·금융), 금감원 외부접점 전수점검 2차 제출",
+   "item": "국내 CSP Managed Backup 백업 파일 보관 종료·삭제(민간·금융), 금감원 외부접점 전수점검 2차 제출",
    "label": "12/31(목)"
   },
   {
@@ -3041,32 +2446,32 @@
    "label": "1/5(화)"
   },
   {
-   "id": "sc163",
    "area": "입찰",
+   "check": "참석자 확정",
    "date": "2027-01-06",
-   "label": "1/6(수)",
+   "id": "sc163",
    "item": "차세대 지방행정공통시스템 설명회 참석 신청 14:00 마감(기업별 2명)",
-   "check": "참석자 확정"
+   "label": "1/6(수)"
   },
   {
    "area": "입찰",
-   "check": "SI 주관 후보·클라우드 구간",
+   "check": "관망(보안관제 전문업체 사업)",
+   "date": "2027-01-06",
+   "id": "sc166",
+   "item": "1/6(수) KLID 클라우드 보안관제 운영 사전규격(R26BD00320989, 30.43억 원) 의견 마감 23:59",
+   "label": "1/6(수)"
+  },
+  {
+   "area": "입찰",
+   "check": "클라우드 구간·CSP 조건",
    "date": "2027-01-07",
-   "id": "sc148",
-   "item": "차세대 지방행정공통시스템(1,527억 원) 본공고 게시 확인 — 12/23 행안부 입찰 공고 진행 발표",
+   "id": "sc164",
+   "item": "차세대 지방행정공통시스템 제안요청 설명회 10:00(KLID 2층)",
    "label": "1/7(목)"
   },
   {
-   "id": "sc164",
    "area": "입찰",
-   "date": "2027-01-07",
-   "label": "1/7(목)",
-   "item": "차세대 지방행정공통시스템 제안요청 설명회 10:00(KLID 2층)",
-   "check": "클라우드 구간·CSP 조건"
-  },
-  {
-   "area": "입찰",
-   "check": "기존 환경 유지 — 관망",
+   "check": "현행 기존 CSP 유지 — 관망",
    "date": "2027-01-11",
    "id": "sc160",
    "item": "KAIT 회계정보분석시스템 클라우드서비스 운영·관리(R26BK01927114, 2.22억 원) 제안서 접수 마감 15:00(KAIT 전자계약시스템)",
@@ -3093,7 +2498,7 @@
    "check": "이용 고객 리포트 백업·대체 BI",
    "date": "2027-01-21",
    "id": "sc110",
-   "item": "네이버클라우드 NIMORO 서비스 종료(민간)",
+   "item": "국내 CSP NIMORO 서비스 종료(민간)",
    "label": "2027년 1월 21일"
   },
   {
@@ -3125,7 +2530,7 @@
    "check": "이용 고객 CLOVA Speech 전환",
    "date": "2027-01-21",
    "id": "sc58",
-   "item": "네이버클라우드 CLOVA Speech Recognition(CSR) 종료(민간·금융)",
+   "item": "국내 CSP CLOVA Speech Recognition(CSR) 종료(민간·금융)",
    "label": "2027년 1월 21일"
   },
   {
@@ -3133,7 +2538,7 @@
    "check": "사용 서버 상위 버전 전환",
    "date": "2027-01-21",
    "id": "sc61",
-   "item": "네이버클라우드 NAVIX 9.6 서버 이미지 판매 종료(민간)",
+   "item": "국내 CSP NAVIX 9.6 서버 이미지 판매 종료(민간)",
    "label": "2027년 1월 21일"
   },
   {
@@ -3143,6 +2548,14 @@
    "id": "sc152",
    "item": "NAVER API HUB 검색 API 제공 한도·기능 변경",
    "label": "1/25(월)"
+  },
+  {
+   "area": "입찰",
+   "check": "DR 구축 실적 요건",
+   "date": "2027-01-26",
+   "id": "sc167",
+   "item": "1/26(화) 수협쇼핑 재해복구시스템 구축(R26BK01930627, 8.50억 원) 제안서 직접 제출 17:00 — 1/27 14:00 설명회·평가",
+   "label": "1/26(화)"
   },
   {
    "area": "입찰",
@@ -3169,6 +2582,14 @@
    "label": "2027년 2월"
   },
   {
+   "area": "금융",
+   "check": "핀테크 고객 신청 지원",
+   "date": "2027-02-01",
+   "id": "sc168",
+   "item": "2027년 2월 금융위 AI 에이전트 기획형 샌드박스 참여 기업 모집(1분기 실증 착수)",
+   "label": "2027년 2월"
+  },
+  {
    "area": "공지",
    "check": "인상 폭",
    "date": "2027-02-01",
@@ -3181,16 +2602,16 @@
    "check": "이용 고객 대체 발송 경로 이전",
    "date": "2027-02-10",
    "id": "sc145",
-   "item": "네이버클라우드 SENS 서비스 종료(민간·공공)",
+   "item": "국내 CSP SENS 서비스 종료(민간·공공)",
    "label": "2/10(수)"
   },
   {
-   "id": "sc165",
    "area": "입찰",
+   "check": "컨소시엄 구성",
    "date": "2027-02-11",
-   "label": "2/11(목)",
+   "id": "sc165",
    "item": "차세대 지방행정공통시스템(R26BK01915511, 1,533.80억 원) 입찰 마감 10:00·개찰 11:00 — 공동수급협정서·참가자격 등록 2/10 18:00",
-   "check": "컨소시엄 구성"
+   "label": "2/11(목)"
   },
   {
    "area": "공지",
@@ -3221,7 +2642,7 @@
    "check": "상위 런타임 전환",
    "date": "2027-02-23",
    "id": "sc91",
-   "item": "네이버클라우드 Cloud Functions php:7.3 런타임 지원 중단(민간·공공·금융)",
+   "item": "국내 CSP Cloud Functions php:7.3 런타임 지원 중단(민간·공공·금융)",
    "label": "2027년 2월 23일"
   },
   {
@@ -3325,7 +2746,7 @@
    "check": "VPC 이전 대상 기관",
    "date": "2027-12-31",
    "id": "sc138",
-   "item": "네이버클라우드 공공 존 Classic 서비스 종료(VPC 이전)",
+   "item": "국내 CSP 공공 존 Classic 서비스 종료(VPC 이전)",
    "label": "2027년 12월 31일"
   },
   {
@@ -3333,7 +2754,7 @@
    "check": "경쟁 CSP 용량",
    "date": "2029-12-31",
    "id": "sc24",
-   "item": "KT클라우드 안산 AIDC(50MW) 준공 목표",
+   "item": "국내 CSP 안산 AIDC(50MW) 준공 목표",
    "label": "2029년"
   },
   {
@@ -3346,6 +2767,86 @@
   }
  ],
  "news": [
+  {
+   "area": "금융",
+   "change": "NEW",
+   "date": "2026-12-31",
+   "id": "n1231-fin",
+   "point": "금융보안원 정보보호 상시평가 지원시스템 해킹(11월 9일, 상호금융 48개사 관련 파일 130여 개), 12/31 전수점검 마감, 클라우드 한 곳 침해 시 다수 금융사 동시 영향",
+   "source": "뉴스클레임",
+   "title": "[긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089312"
+  },
+  {
+   "area": "공공",
+   "change": "NEW",
+   "date": "2026-12-30",
+   "id": "n1230-gov3",
+   "point": "과기정통부 CISO 간담회 뒤 보안점검·피해 기업 개별 면담 진행, 국정원과 국내 CSP가 피해 공공기관과 협의",
+   "source": "딜사이트경제TV",
+   "title": "[이슈플러스] NHN·네이버 이어 카카오까지…클라우드 3사 다 털렸다",
+   "url": "https://news.nate.com/view/20261230n26185"
+  },
+  {
+   "area": "민간",
+   "change": "NEW",
+   "date": "2026-12-30",
+   "id": "n1230-infra",
+   "point": "고객사가 통제하기 어려운 CSP 운영 시스템 침해가 개인정보 유출로 이어짐, NHN 사고가 페이코·기아샵에서 SK텔레콤 티딜까지 확산, 일부 서비스 이용 제한",
+   "source": "녹색경제신문",
+   "title": "클라우드 4사 잇단 해킹…고객사 통제 밖 '인프라 보안' 비상",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=359064"
+  },
+  {
+   "area": "공공",
+   "change": "NEW",
+   "date": "2026-12-30",
+   "id": "n1230-saeol",
+   "point": "행안부 12/30 입찰 공고 진행 발표 — 243개 지방정부 인프라를 16개 광역 단위 클라우드 네이티브로 전환·통합, 2028년부터 3단계 개통, AI 코딩 개발 체계",
+   "source": "네이트 뉴스",
+   "title": "1527억 들여 지방행정공통시스템 전면 개편…AI·클라우드 네이티브 도입",
+   "url": "https://m.news.nate.com/view/20261230n17449"
+  },
+  {
+   "area": "민간",
+   "change": "NEW",
+   "date": "2026-12-30",
+   "id": "n1230-gumi",
+   "point": "구미시 2026년 투자유치 — 협약 10곳 4조 8,219억 원, 삼성SDS AI 데이터센터 등 대형 사업, AI·반도체 5년 누적 12조 5,036억 원",
+   "source": "데일리안",
+   "title": "구미 5조 투자유치에 고용 3723명…AI 데이터센터가 견인",
+   "url": "https://www.dailian.co.kr/news/view/1733838/"
+  },
+  {
+   "area": "금융",
+   "change": "NEW",
+   "date": "2026-12-30",
+   "id": "n1230-fsc",
+   "point": "금융위 12/30 민관합동 금융권 AX 추진단 1차 회의 — AI 에이전트 실증 2027년 1분기 기획형 샌드박스, 1단계 본인계좌 이체·한도 내 결제, 금융결제원 결제 프로토콜·금융보안원 보안 프레임워크",
+   "source": "엠에스투데이",
+   "title": "AI가 계좌이체·보험 가입까지…금융시장 대전환 예고",
+   "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200926"
+  },
+  {
+   "area": "민간",
+   "change": "NEW",
+   "date": "2026-12-30",
+   "id": "n1230-kakao",
+   "point": "12/24 20:16 비정상 접속·관리자 계정 탈취, 이메일·사용자명·비밀번호(일부 해독 정황)·액세스·시크릿 키 유출 정황, 피해 고객사 수·공공기관용 영향 여부 미공개",
+   "source": "알파경제",
+   "title": "NHN·네이버 이어 국내 CSP까지 해킹…피해 규모는 미공개",
+   "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=206027"
+  },
+  {
+   "area": "공공",
+   "change": "NEW",
+   "date": "2026-12-29",
+   "id": "n1229-classic",
+   "point": "공공 Classic 전체 2027년 12월 31일 종료(12/17 공지), CSAP 인증 제외 기존 서버도 계속 이용 가능하나 보안 패치·취약점 대응 제한, 인증·제외 서버 혼합 운영 가능",
+   "source": "뉴스핌",
+   "title": "국내 CSP, 보안인증 제외되도 운영…공공 클라우드 사후관리 허점",
+   "url": "https://www.newspim.com/news/view/20261228001075"
+  },
   {
    "id": "n1230-klid",
    "area": "입찰",
@@ -3732,33 +3233,33 @@
  "keywords": [
   {
    "area": "공공",
-   "keyword": "과기정통부 CSP 보안점검 착수",
-   "core": "12/29 CISO 간담회, 'CSP 보안점검 계획(안)', 침해 기업 개별 면담",
-   "point": "담당 고객별 키 교체·계정 점검 결과 보고서를 점검 대응 패키지로 제공"
+   "keyword": "국정원·국내 CSP, 피해 공공기관 협의",
+   "core": "공공 NKS 영향권 200여 곳, 과기정통부 점검·개별 면담 병행",
+   "point": "담당 공공 고객에 키 교체·계정 점검 결과 보고서 발송"
   },
   {
-   "area": "입찰",
-   "keyword": "차세대 지방행정공통시스템 본공고",
-   "core": "배정 1,533.80억 원, 90:10, 대기업·상호출자제한 참여 허용, 2/11 마감",
-   "point": "1/7 설명회 참석, 주관 SI 컨소시엄에 시·도 클라우드 전환 구간 파트너 제안"
-  },
-  {
-   "area": "민간",
-   "keyword": "클라우드 4사 침해 — 인증 실효성 논란",
-   "core": "한 CSP 12/27 공지, 국회 과방위 한 CSP 인증 점검 미흡 지적",
-   "point": "보안 점검 이력 공개를 MSP 차별화 메시지로"
+   "area": "공공",
+   "keyword": "공공 Classic — CSAP 제외 서버 혼합 운영",
+   "core": "2027년 12월 31일 종료, 제외 서버는 보안 패치 제한(뉴스핌 12/29)",
+   "point": "서버별 인증 상태 점검표와 VPC 이전 견적을 1월 예산 협의에"
   },
   {
    "area": "금융",
-   "keyword": "금감원 위협정보 공유 플랫폼",
-   "core": "12/30 시범, 대형 금융사·전자금융업자 52곳 정보 제공",
-   "point": "중소 금융 고객에 공유 정보 기반 차단·점검 운영 지원 제안"
+   "keyword": "금융위 AI 에이전트 실증",
+   "core": "12/30 AX 추진단 1차 회의, 2027년 1분기 기획형 샌드박스(2월 모집)",
+   "point": "핀테크 고객에 외부 AI 연계용 클라우드·보안 구성안 제안"
   },
   {
    "area": "입찰",
-   "keyword": "중앙대 LMS·AI 챗봇·클라우드 D-6",
+   "keyword": "차세대 지방행정공통 — 행안부 공고 발표",
+   "core": "1,527억 원, 16개 시·도 클라우드 네이티브 통합, 1/7 설명회",
+   "point": "설명회 참석, SI 컨소시엄에 시·도 클라우드 운영 구간 제안"
+  },
+  {
+   "area": "입찰",
+   "keyword": "중앙대 LMS·AI 챗봇·클라우드 D-5",
    "core": "0.30억 원, 80:20, 2027년 1월 5일 10:00 마감, RFP 가능",
-   "point": "12/31까지 LMS 파트너 확정·클라우드·CDN 견적"
+   "point": "오늘까지 LMS 파트너 확정·클라우드·CDN 견적"
   }
  ],
  "g2b": [
@@ -3798,7 +3299,7 @@
     "elig": "가능",
     "src": "브리핑 RFP 확인"
    },
-   "why": "기본 A 50 · 업무 적합 +10(클라우드 인프라 운영·관리 MSP) · 규모 +5(1~20억) · 준비 기간 0(마감까지 12일) · 신용등급 가점 · 상주 인력 필요(주간 관제 1인)"
+   "why": "기본 A 50 · 업무 적합 +10(클라우드 인프라 운영·관리 MSP) · 규모 +5(1~20억) · 준비 기간 0(마감까지 11일) · 신용등급 가점 · 상주 인력 필요(주간 관제 1인)"
   },
   {
    "added": "2026-12-08T08:20:00+09:00",
@@ -3876,7 +3377,7 @@
     "elig": "가능",
     "src": "브리핑 RFP 확인"
    },
-   "why": "기본 B 30 · 규모 −5(1억 미만) · CSP 상품 연계 +10(클라우드 인프라·CDN·Object Storage 제공 구간, CSP 제안사 선택) · 준비 기간 −10(마감까지 6일) · 가격 비중 20% · 신용등급 가점"
+   "why": "기본 B 30 · 규모 −5(1억 미만) · CSP 상품 연계 +10(클라우드 인프라·CDN·Object Storage 제공 구간, CSP 제안사 선택) · 준비 기간 −10(마감까지 5일) · 가격 비중 20% · 신용등급 가점"
   },
   {
    "added": "2026-12-18T08:20:00+09:00",
@@ -3918,41 +3419,78 @@
     "elig": "가능",
     "src": "브리핑 RFP 확인"
    },
-   "why": "기본 B 30 · 규모 +5 · 준비 기간 +5(마감까지 28일) · 유사 용역 실적 배점 −5 · 기존 수행사(2025년 12월 선행 사전타당성 조사) −10 · 신용등급 가점"
+   "why": "기본 B 30 · 규모 +5 · 준비 기간 +5(마감까지 27일) · 유사 용역 실적 배점 −5 · 기존 수행사(2025년 12월 선행 사전타당성 조사) −10 · 신용등급 가점"
   },
   {
-   "id": "R26BK01915511",
-   "no": "R26BK01915511",
-   "ord": "000",
-   "kind": "입찰공고",
-   "name": "차세대 지방행정공통시스템 구축",
-   "orderer": "조달청 서울지방조달청",
+   "added": "2026-12-30T08:40:00+09:00",
    "agency": "한국지역정보개발원",
    "budget_eok": 1533.798,
-   "price_eok": 1388.427,
-   "posted": "2026-12-29 17:30",
    "due": "2027-02-11 10:00",
-   "open": "2027-02-11 11:00",
-   "method": "일반경쟁(협상에 의한 계약, SW사업, 장기계속)",
-   "fit": "B",
-   "prob": 25,
-   "why": "기본 B 30 · 규모 −10(50억 초과) · 준비 기간 +5(마감까지 43일) · 대기업·상호출자제한기업집단 참여 허용(SW진흥법 제48조제3항 예외사업) · 신용등급 배점 확인 예정(제안요청서 미첨부)",
-   "how": "주관 SI 컨소시엄(공동수급 5개사 이하, 지분 10% 이상)의 16개 시·도 클라우드 네이티브 전환·인프라 운영 구간 참여 또는 하도급(하도급지킴이)",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915511&bidPbancOrd=000",
-   "note": "12/29 17:30 등록. 배정 1,533.80억 원(추정가격 1,388.43억 원), 총 사업예산 1,527.27억 원(계약 후 ~2029년 12월 31일, 장기계속). 1468 업종, 공동이행 5인 이하·최소 지분 10%, 차등점수제, 하도급지킴이. 설명회 2027년 1월 7일(목) 10:00 KLID 2층. 제안요청서는 공고 첨부에 없음(조달청 위탁 입찰공고서만) — CSP·상주·평가 세부는 확인 예정. 사전규격(12/4 최초·12/17 수정, 12/22 의견 마감)에서 이어진 본공고.",
-   "added": "2026-12-30T08:40:00+09:00",
-   "src": "나라장터",
-   "eval_tech": 90,
    "eval_price": 10,
-   "sucsfbid": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
-   "item": "정보시스템개발서비스",
+   "eval_tech": 90,
+   "fit": "B",
    "flags": [],
+   "how": "주관 SI 컨소시엄(공동수급 5개사 이하, 지분 10% 이상)의 16개 시·도 클라우드 네이티브 전환·인프라 운영 구간 참여 또는 하도급(하도급지킴이)",
+   "id": "R26BK01915511",
+   "incumbent_checked": "2026-12-30",
+   "item": "정보시스템개발서비스",
+   "kind": "입찰공고",
+   "method": "일반경쟁(협상에 의한 계약, SW사업, 장기계속)",
+   "name": "차세대 지방행정공통시스템 구축",
+   "no": "R26BK01915511",
+   "note": "12/29 17:30 등록. 배정 1,533.80억 원(추정가격 1,388.43억 원), 총 사업예산 1,527.27억 원(계약 후 ~2029년 12월 31일, 장기계속). 1468 업종, 공동이행 5인 이하·최소 지분 10%, 차등점수제, 하도급지킴이. 설명회 2027년 1월 7일(목) 10:00 KLID 2층. 제안요청서는 공고 첨부에 없음(조달청 위탁 입찰공고서만) — CSP·상주·평가 세부는 확인 예정. 사전규격(12/4 최초·12/17 수정, 12/22 의견 마감)에서 이어진 본공고. 참고: 2024~2025년 ISMP는 삼성SDS 컨소시엄 수행(서울경제) — 본사업 기존 수행사 아님. 행안부 12/30 공고 발표 — 243개 지방정부 인프라를 16개 광역 단위 클라우드 네이티브로 전환·통합, 2028년부터 3단계 개통, AI 코딩 개발 체계.",
+   "open": "2027-02-11 11:00",
+   "ord": "000",
+   "orderer": "조달청 서울지방조달청",
+   "posted": "2026-12-29 17:30",
+   "price_eok": 1388.427,
+   "prob": 25,
+   "src": "나라장터",
+   "sucsfbid": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915511&bidPbancOrd=000",
    "verified": {
     "at": "2026-12-30",
     "elig": "가능",
     "src": "브리핑 RFP 확인"
    },
-   "incumbent_checked": "2026-12-30"
+   "why": "기본 B 30 · 규모 −10(50억 초과) · 준비 기간 +5(마감까지 42일) · 대기업·상호출자제한기업집단 참여 허용(SW진흥법 제48조제3항 예외사업) · 신용등급 배점 확인 예정(제안요청서 미첨부)"
+  },
+  {
+   "id": "R26BK01930627",
+   "no": "R26BK01930627",
+   "ord": "000",
+   "kind": "입찰공고",
+   "name": "수협쇼핑 재해복구시스템 구축",
+   "orderer": "수협중앙회",
+   "agency": "수협중앙회",
+   "budget_eok": 8.5,
+   "price_eok": 7.7273,
+   "posted": "2026-12-30 15:49",
+   "due": "2027-01-26 17:00",
+   "open": "2027-01-26 17:00",
+   "method": "제한경쟁(협상에 의한 계약)",
+   "fit": "C",
+   "prob": 15,
+   "why": "기본 C 10 · 업무 부적합(HW 도입 중심 DR 구축) −10 · 규모 +5(1~20억) · 제한경쟁 +5 · 준비 기간 +5(마감까지 26일) · 실적 요건(최근 5년 DR 구축 5억 원 이상) · 신용등급 가점 · 상주 인력 필요(테스트 기간)",
+   "how": "참고 — 수협 용인 DR센터 안 x86 서버·SW 도입·복제 구성 사업(민간 클라우드 과업 아님). DR 구축 실적 5억 원 이상 보유 시에만 단독 참여 가능(공동수급·재하도급 불허)",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01930627&bidPbancOrd=000",
+   "note": "12/30 15:49 등록(입찰공고문·제안요청서 '재게시', 사전규격 R26BD00312060). 제안서 직접 제출 2027년 1월 26일(화) 17:00 수협중앙회 ICT전략실, 설명회·평가 1/27 14:00(불참 시 무효). 사업기간 계약일로부터 4개월. 기술 80:가격 20, 70점 이상 협상적격. RTO 3시간·RPO 약 5분 Hot Site, 주 센터와 같은 제조사 서버 4식·OS·SW 도입, 용인 마북 기존 DR센터에 설치",
+   "added": "2026-12-31T08:45:00+09:00",
+   "src": "나라장터",
+   "eval_tech": 80,
+   "eval_price": 20,
+   "sucsfbid": "협상에의한계약-협상에 의한 낙찰자 결정",
+   "item": "",
+   "flags": [
+    "credit",
+    "onsite"
+   ],
+   "verified": {
+    "elig": "가능",
+    "at": "2026-12-31",
+    "src": "브리핑 RFP 확인"
+   },
+   "incumbent_checked": "2026-12-31"
   },
   {
    "added": "2026-12-23T08:40:00+09:00",
@@ -3996,7 +3534,7 @@
     "elig": "가능",
     "src": "브리핑 RFP 확인"
    },
-   "why": "기본 C 10 · 업무 부적합(ISMP) −10 · 규모 +5 · 재공고 +5 · 준비 기간 0(마감까지 13일) · 상주 인력 필요(현황분석 기간)"
+   "why": "기본 C 10 · 업무 부적합(ISMP) −10 · 규모 +5 · 재공고 +5 · 준비 기간 0(마감까지 12일) · 상주 인력 필요(현황분석 기간)"
   },
   {
    "added": "2026-12-28T08:45:00+09:00",
@@ -4060,7 +3598,7 @@
     "elig": "가능",
     "src": "브리핑 RFP 확인"
    },
-   "why": "기본 C 10 · 규모 +5 · 본공고 전환(사전규격 R26BD00287896) · 준비 기간 −10(마감까지 6일)"
+   "why": "기본 C 10 · 규모 +5 · 본공고 전환(사전규격 R26BD00287896) · 준비 기간 −10(마감까지 5일)"
   },
   {
    "added": "2026-12-25T08:40:00+09:00",
@@ -4126,7 +3664,7 @@
     "elig": "가능",
     "src": "브리핑 RFP 확인"
    },
-   "why": "기본 C 10 · 업무 부적합(기본계획 수립) −10 · 규모 +5 · 본공고 전환(사전규격 R26BD00317449) · 준비 기간 −10(마감까지 6일) · 신용등급 가점 → 하한 5"
+   "why": "기본 C 10 · 업무 부적합(기본계획 수립) −10 · 규모 +5 · 본공고 전환(사전규격 R26BD00317449) · 준비 기간 −10(마감까지 5일) · 신용등급 가점 → 하한 5"
   },
   {
    "added": "2026-12-24T08:50:00+09:00",
@@ -4159,6 +3697,42 @@
    "url": "https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00319798",
    "verified": null,
    "why": "기본 C 10 · 업무 부적합(감리) −10 · 규모 −5(1억 미만) · 의견등록 마감(12/28, 사전규격 선점 +5 제외) · 중소기업 제한 가능성 −20 → 하한 5"
+  },
+  {
+   "id": "R26BD00320989",
+   "no": "R26BD00320989",
+   "ord": "",
+   "kind": "사전규격",
+   "name": "2027년 KLID 클라우드 보안관제 운영",
+   "orderer": "조달청 서울지방조달청",
+   "agency": "한국지역정보개발원",
+   "budget_eok": 30.4324,
+   "price_eok": null,
+   "posted": "2026-12-30 09:47",
+   "due": "2027-01-06 23:59",
+   "open": "",
+   "method": "일반경쟁(협상에 의한 계약, 사전규격서)",
+   "fit": "C",
+   "prob": 5,
+   "why": "기본 C 10 · 업무 부적합(보안관제 전문) −10 · 규모 0(20~50억) · 사전규격 선점 +5 · 상주 인력 필요(24시간 교대)",
+   "how": "참고 — 보안관제 전문업체(업종 6526) 사업. 지역클라우드센터·DR센터·민간 클라우드 통합 보안관제 요구는 클라우드 운영 사업의 관제 연계 요건 참고용",
+   "url": "https://www.g2b.go.kr/link/PRVA004_02/single/?bfSpecRegNo=R26BD00320989",
+   "note": "12/30 09:47 공개, 의견 2027년 1월 6일 23:59. 사업기간 2027.1.1~12.31, 30.24억 원(사전규격서), 모의해킹 추가 인력 16M/M. 참가자격: 보안관제 전문업체(6526) 등록, SW진흥법 제48조 미준용·대기업 참여 가능. 평가 90:10, 85% 이상 협상적격, 상생협력 5점. 투입인력 작업 장소 상주·24시간 365일 교대",
+   "added": "2026-12-31T08:45:00+09:00",
+   "src": "나라장터",
+   "eval_tech": 90,
+   "eval_price": 10,
+   "sucsfbid": "",
+   "item": "컴퓨터네트워크또는인터넷보안서비스",
+   "flags": [
+    "onsite"
+   ],
+   "verified": {
+    "elig": "가능",
+    "at": "2026-12-31",
+    "src": "브리핑 RFP 확인"
+   },
+   "incumbent_checked": "2026-12-31"
   }
  ],
  "opportunities": [
@@ -4228,7 +3802,7 @@
    "scale": "미공개",
    "scale_eok": null,
    "stage": "시장 기회",
-   "status": "12/22 공공 NKS 비정상 접근 인지, 관리자 이메일·전화번호 일부 유출, 영향권 200여 곳(실제 피해 수 아님). 12/28 개인정보위·KISA 세부 조사 착수(뉴시스), 공격자가 고객사 API 키를 탈취해 NKS에 접근 — 대학 100여 곳 생성형 AI 플랫폼 공급사 마인드로직의 인증정보 유출 통지(블로터 12/28). 12/25 전 존 API 일부 제한·STS 임시 키 비활성화 지속 / **추가된 내용**: 12/29 과기정통부 CSP 보안 간담회 — KISA·주요 CSP CISO 15여 명, 'CSP 보안점검 계획(안)' 설명, 침해 기업 개별 면담(비즈워치 12/29)",
+   "status": "추가된 내용(12/30): 국정원과 국내 CSP가 피해 공공기관과 협의 중, 과기정통부 보안점검·피해 기업 개별 면담 진행(딜사이트경제TV). 12/22 공공 NKS 비정상 접근 인지, 관리자 이메일·전화번호 일부 유출, 영향권 200여 곳(실제 피해 수 아님). 12/28 개인정보위·KISA 세부 조사 착수(뉴시스), 공격자가 고객사 API 키를 탈취해 NKS에 접근 — 대학 100여 곳 생성형 AI 플랫폼 공급사 마인드로직의 인증정보 유출 통지(블로터 12/28). 12/25 전 존 API 일부 제한·STS 임시 키 비활성화 지속 / **추가된 내용**: 12/29 과기정통부 CSP 보안 간담회 — KISA·주요 CSP CISO 15여 명, 'CSP 보안점검 계획(안)' 설명, 침해 기업 개별 면담(비즈워치 12/29)",
    "url": "https://www.bloter.net/news/articleView.html?idxno=682584",
    "why": "기본 A 50 · 업무 적합 +10 · 발주 미확정 −5",
    "upd": "2026-12-30"
@@ -4763,7 +4337,7 @@
    "scale": "미공개",
    "scale_eok": null,
    "stage": "시장 기회",
-   "status": "국내 CSP 공공 존 'Classic 서비스 종료 및 VPC 이전 안내(2027.12.31)' 공지(12/17). 이전 대상 기관 수·지원 방식은 공개되지 않음",
+   "status": "추가된 내용(12/29 뉴스핌): CSAP 인증에서 제외된 기존 Classic 서버도 계속 이용 가능하나 보안 패치·취약점 대응이 제한되고, 인증·제외 서버 혼합 운영이 가능해 서버별 인증 여부 확인 필요. 국내 CSP 공공 존 'Classic 서비스 종료 및 VPC 이전 안내(2027.12.31)' 공지(12/17). 이전 대상 기관 수·지원 방식은 공개되지 않음",
    "url": "https://www.gov-ncloud.com/support/notice/guide",
    "why": "기본 A 50 · 업무 적합 +10 · CSP 상품 연계 +10 · 발주 미확정 −5"
   },
@@ -5353,6 +4927,23 @@
   }
  ],
  "results": [
+  {
+   "added": "2026-12-31T08:45:00+09:00",
+   "agency": "한국지능정보사회진흥원",
+   "amt_eok": 38.956,
+   "bidders": 1,
+   "fit": "B",
+   "id": "res-R26BK01927793",
+   "name": "26년 클라우드 네이티브 전환 2차 사업(정부24) 수의시담",
+   "no": "R26BK01927793",
+   "note": "원공고 R26BK01876478 단일응찰 유찰 뒤 수의시담 — 1개사 전자시담, 투찰률 100%(개찰결과 목록 API)",
+   "opened": "2026-12-30 12:00",
+   "ord": "000",
+   "rate": 100.0,
+   "src": "나라장터",
+   "tracked": true,
+   "winner": "주식회사 솔리데오"
+  },
   {
    "id": "res-R26BK01923571",
    "no": "R26BK01923571",
@@ -7137,6 +6728,108 @@
    "top": "",
    "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20985224",
    "year": 2026
+  },
+  {
+   "added": "2026-12-31",
+   "agency": "전남광주통합특별시 강진군",
+   "bid": "",
+   "budget_eok": 1.2,
+   "id": "R26DD20988056",
+   "method": "일반경쟁",
+   "month": 1,
+   "name": "2027년 온나라2.0 클라우드 서비스 이용 용역",
+   "no": "R26DD20988056",
+   "posted": "2026-12-30",
+   "spec": "",
+   "stage": "",
+   "top": "",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20988056",
+   "year": 2027
+  },
+  {
+   "added": "2026-12-31",
+   "agency": "충청남도 보령시",
+   "bid": "",
+   "budget_eok": 1.88,
+   "id": "R26DD20989229",
+   "method": "일반경쟁",
+   "month": 2,
+   "name": "누리집 전면개편을 위한 클라우드 환경 구축",
+   "no": "R26DD20989229",
+   "posted": "2026-12-31",
+   "spec": "",
+   "stage": "",
+   "top": "",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20989229",
+   "year": 2027
+  },
+  {
+   "added": "2026-12-31",
+   "agency": "한국지능정보사회진흥원",
+   "bid": "",
+   "budget_eok": 3.768,
+   "id": "R26DD20989018",
+   "method": "제한경쟁",
+   "month": 12,
+   "name": "26년 클라우드 네이티브 전환 2차 사업(정부24) 위탁감리",
+   "no": "R26DD20989018",
+   "posted": "2026-12-30",
+   "spec": "",
+   "stage": "",
+   "top": "",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20989018",
+   "year": 2026
+  },
+  {
+   "added": "2026-12-31",
+   "agency": "한국지능정보사회진흥원",
+   "bid": "",
+   "budget_eok": 3.768,
+   "id": "R26DD20989005",
+   "method": "제한경쟁",
+   "month": 12,
+   "name": "26년 클라우드 네이티브 전환 2차 사업(정부24) 위탁감리 입찰공모",
+   "no": "R26DD20989005",
+   "posted": "2026-12-30",
+   "spec": "",
+   "stage": "",
+   "top": "",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20989005",
+   "year": 2026
+  },
+  {
+   "added": "2026-12-31",
+   "agency": "전남광주통합특별시 강진군",
+   "bid": "",
+   "budget_eok": 0.2505,
+   "id": "R26DD20987980",
+   "method": "수의계약",
+   "month": 1,
+   "name": "공공비축미 매입 플랫폼 클라우드 서비스 이용료",
+   "no": "R26DD20987980",
+   "posted": "2026-12-30",
+   "spec": "",
+   "stage": "",
+   "top": "",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20987980",
+   "year": 2027
+  },
+  {
+   "added": "2026-12-31",
+   "agency": "전남광주통합특별시 강진군",
+   "bid": "",
+   "budget_eok": 0.3217,
+   "id": "R26DD20988039",
+   "method": "수의계약",
+   "month": 1,
+   "name": "2027년 강진품애 온 군민제도 클라우드 유지관리 용역",
+   "no": "R26DD20988039",
+   "posted": "2026-12-30",
+   "spec": "",
+   "stage": "",
+   "top": "",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20988039",
+   "year": 2027
   }
  ],
  "perf": {
